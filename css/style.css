@@ -1,3 +1,18 @@
+/* ==========================================================================
+   BLACK TIE DIGITAL INDIA - style.css
+   Organised in the same order as the home page:
+   00 Variables & base      08 Case studies          16 Testimonials
+   01 Section system        09 ROI calculator        17 RSVP invitation
+   02 Navbar & breadcrumb   10 Process timeline      18 FAQ
+   03 Hero                  11 Why us                19 Footer
+   04 Ticker                12 Dress your brand      20 Floating UI
+   05 Stats                 13 Industries            21 Other pages (shared)
+   06 Services              14 Partners              22 Smooth scroll & motion
+   07 Clients               15 (reserved)
+   Colour rhythm: LIGHT (cream) and DARK (black) sections alternate.
+   ========================================================================== */
+
+/* ---------- 00. VARIABLES & BASE ---------- */
 :root {
   --color-gold: #d4af37;
   --color-gold-light: #f5d76e;
@@ -167,15 +182,29 @@ label,
   border-radius: 30px;
 }
 
-/* bow-tie divider: <div class="bt-divider" aria-hidden="true"></div> */
+/* necktie + ribbon bow divider: black tie on light sections, white tie on dark sections
+   usage: <div class="bt-divider" aria-hidden="true"></div> */
 .bt-divider:empty {
-  height: 20px;
-  max-width: 420px;
-  margin: 0 auto 28px;
+  height: 60px;
+  max-width: 480px;
+  margin: 0 auto 24px;
   background:
-    linear-gradient(90deg, transparent, var(--color-gold)) left center / calc(50% - 32px) 1px no-repeat,
-    linear-gradient(90deg, var(--color-gold), transparent) right center / calc(50% - 32px) 1px no-repeat,
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 20'%3E%3Cpath d='M20 10 L2 1 V19 Z M20 10 L38 1 V19 Z' fill='%23d4af37'/%3E%3Ccircle cx='20' cy='10' r='3.5' fill='%23f5d76e'/%3E%3C/svg%3E") center / 40px 20px no-repeat;
+    linear-gradient(90deg, transparent, #111) 0 11px / calc(50% - 44px) 1px no-repeat,
+    linear-gradient(90deg, #111, transparent) 100% 11px / calc(50% - 44px) 1px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 60'%3E%3Cpath d='M29 13h6l5 38-8 7-8-7z' fill='%23222'/%3E%3Cpath d='M32 15v38' stroke='%23888' stroke-width='1' opacity='.7'/%3E%3Cpath d='M32 11C26 3 17 4 17 10c0 6 9 7 15 1z' fill='%23111'/%3E%3Cpath d='M32 11C38 3 47 4 47 10c0 6-9 7-15 1z' fill='%23111'/%3E%3Cpath d='M30 10 21 8M34 10 43 8' stroke='%23999' stroke-width='1' opacity='.55'/%3E%3Ccircle cx='32' cy='11' r='3.4' fill='%23383838'/%3E%3C/svg%3E") center / 64px 60px no-repeat;
+}
+
+/* white tie on dark sections */
+.dark .bt-divider:empty,
+.case-study-scroll>.bt-divider:empty,
+.partner-section>.bt-divider:empty {
+  height: 60px;
+  max-width: 480px;
+  margin: 0 auto 24px;
+  background:
+    linear-gradient(90deg, transparent, #fff) 0 11px / calc(50% - 44px) 1px no-repeat,
+    linear-gradient(90deg, #fff, transparent) 100% 11px / calc(50% - 44px) 1px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 60'%3E%3Cpath d='M29 13h6l5 38-8 7-8-7z' fill='%23f2f2f2'/%3E%3Cpath d='M32 15v38' stroke='%23999' stroke-width='1' opacity='.7'/%3E%3Cpath d='M32 11C26 3 17 4 17 10c0 6 9 7 15 1z' fill='%23ffffff'/%3E%3Cpath d='M32 11C38 3 47 4 47 10c0 6-9 7-15 1z' fill='%23ffffff'/%3E%3Cpath d='M30 10 21 8M34 10 43 8' stroke='%23777' stroke-width='1' opacity='.55'/%3E%3Ccircle cx='32' cy='11' r='3.4' fill='%23d0d0d0'/%3E%3C/svg%3E") center / 64px 60px no-repeat;
 }
 
 /* older inline markup (<i></i><svg></svg><i></i>) on other pages */

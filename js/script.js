@@ -1,3 +1,15 @@
+/* ==========================================================================
+   BLACK TIE DIGITAL INDIA - script.js
+   Order follows the home page:
+   00 Smooth scroll (Lenis)   05 Stats counters        10 ROI calculator
+   01 Navbar & footer         06 Clients & partners    11 Process timeline
+   02 Cursor (unchanged)      07 Case studies          12 Dress your brand
+   03 Back to top             08 Testimonials          13 RSVP form
+   04 Hero                    09 Ticker                14 Sticky CTA
+   All blocks are guarded, so this file is safe on every page.
+   Needs (before this file): https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js
+   ========================================================================== */
+
 document.addEventListener("DOMContentLoaded", function () {
 
   /* ---------- 00. Smooth scrolling (Lenis) ---------- */
@@ -217,7 +229,7 @@ document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".case-card").forEach((c, i) => {
     const t = document.createElement("span");
     t.className = "ticket";
-    t.textContent = "Admit One · Case #" + String(i + 1).padStart(2, "0");
+    t.textContent = "Case Study #" + String(i + 1).padStart(2, "0");
     c.appendChild(t);
   });
 
@@ -284,7 +296,7 @@ document.addEventListener("DOMContentLoaded", function () {
       const f = new FormData(form);
       if (!f.get("name") || !f.get("phone")) { alert("Please enter your name and phone number."); return; }
       const msg = "Hi Black Tie Digital, I'd like a free strategy session.\nName: " + f.get("name") +
-        "\nPhone: " + f.get("phone") + "\nWebsite/Instagram: " + (f.get("url") || "-") + "\nOccasion: " + f.get("service");
+        "\nPhone: " + f.get("phone") + "\nWebsite/Instagram: " + (f.get("url") || "-") + "\nService: " + f.get("service");
       window.open("https://wa.me/918890099108?text=" + encodeURIComponent(msg), "_blank", "noopener");
       document.getElementById("rsvpDone").hidden = false;
     });
