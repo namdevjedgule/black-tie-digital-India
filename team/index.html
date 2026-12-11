@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Meet Our Team | Black Tie Digital India</title>
+  <meta name="description"
+    content="Meet the strategists, creatives and marketers behind Black Tie Digital India's 500+ successful client campaigns." />
+  <link href="https://blacktiedigitalindia.com/team/" rel="canonical" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Meet Our Team | Black Tie Digital India" />
+  <meta property="og:description"
+    content="Meet the strategists, creatives and marketers behind 500+ successful client campaigns." />
+  <meta property="og:url" content="https://blacktiedigitalindia.com/team/" />
+  <meta property="og:image" content="https://blacktiedigitalindia.com/images/logo/black-tie-digital.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link href="/favicon_io/favicon.ico" rel="icon" type="image/x-icon" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link
+    href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&amp;f[]=satoshi@400,500,700&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link href="/css/style.css" rel="stylesheet" />
+  <link href="/css/new-sections.css" rel="stylesheet" />
+  <style>
+    /* Team page only. Shared styles come from new-sections.css */
+    .tm-hero {
+      padding: 120px 6% 70px;
+      text-align: center;
+      color: var(--color-white);
+      background: radial-gradient(circle at top, var(--color-charcoal), var(--color-black) 70%);
+    }
+
+    .tm-hero .breadcrumb {
+      left: 0;
+      text-align: left;
+    }
+
+    .tm-hero h1 {
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.15;
+      margin: 10px 0 18px;
+    }
+
+    .tm-hero h1 em {
+      font-style: normal;
+      background: var(--gradient-gold);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .tm-hero p {
+      max-width: 700px;
+      margin: auto;
+      color: var(--color-gray-light);
+      line-height: 1.7;
+    }
+
+
+    .tm-values {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .tm-cta {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .tm-cta h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(32px, 5vw, 48px);
+      margin-bottom: 12px;
+    }
+
+    .tm-cta h2 em {
+      font-style: normal;
+      color: var(--color-gold-light);
+    }
+
+    .tm-cta p {
+      color: var(--color-gray-light);
+      margin-bottom: 26px;
+    }
+
+    .tm-cta .consultation-btn {
+      margin-top: 0;
+    }
+
+    @media (max-width: 992px) {
+      .tm-values {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .tm-values {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Leadership spotlight */
+    .spot {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 70px;
+      align-items: center;
+      max-width: 1050px;
+      margin: 0 auto 90px;
+    }
+
+    .spot:last-of-type {
+      margin-bottom: 20px;
+    }
+
+    .spot.flip .spot-photo {
+      order: 2;
+    }
+
+    .spot-photo {
+      position: relative;
+      width: 100%;
+      max-width: 380px;
+      justify-self: center;
+      isolation: isolate;
+    }
+
+    .spot-photo::before {
+      content: "";
+      position: absolute;
+      inset: -40px;
+      z-index: -2;
+      background: radial-gradient(circle, rgba(212, 175, 55, .35), transparent 65%);
+    }
+
+    .spot-photo::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      transform: translate(18px, 18px);
+      border: 2px solid var(--color-gold);
+      border-radius: 6px;
+      z-index: -1;
+      transition: .5s;
+    }
+
+    .spot:hover .spot-photo::after {
+      transform: translate(8px, 8px);
+    }
+
+    .spot-photo img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 6px;
+      filter: grayscale(.5) contrast(1.05);
+      transition: .5s;
+    }
+
+    .spot:hover .spot-photo img {
+      filter: none;
+    }
+
+    .spot-no {
+      position: absolute;
+      top: -46px;
+      left: -18px;
+      font-family: 'Clash Display', sans-serif;
+      font-size: 110px;
+      line-height: 1;
+      color: transparent;
+      -webkit-text-stroke: 1.5px var(--color-gold);
+      z-index: 2;
+    }
+
+    .spot-info {
+      position: relative;
+      padding-top: 30px;
+    }
+
+    .ghost-name {
+      position: absolute;
+      top: -34px;
+      left: -6px;
+      font-family: 'Clash Display', sans-serif;
+      font-size: clamp(80px, 11vw, 160px);
+      font-weight: 700;
+      line-height: 1;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(212, 175, 55, .22);
+      text-transform: uppercase;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .spot-info .role,
+    .spot-info h2,
+    .spot-info p {
+      position: relative;
+    }
+
+    .spot-info .role {
+      display: inline-block;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--color-true-black);
+      background: var(--gradient-gold);
+      border-radius: 30px;
+    }
+
+    .spot-info h2 {
+      margin: 18px 0 14px;
+      font-size: clamp(34px, 4.5vw, 52px);
+      color: var(--color-white);
+    }
+
+    .spot-info h2::after {
+      content: "";
+      display: block;
+      width: 70px;
+      height: 3px;
+      margin-top: 14px;
+      background: var(--gradient-gold);
+      border-radius: 3px;
+    }
+
+    .spot-info p {
+      color: var(--color-gray-light);
+      line-height: 1.8;
+      font-size: 16px;
+      max-width: 460px;
+    }
+
+    /* Team size strip */
+    .tm-strip {
+      display: flex;
+      align-items: center;
+      gap: 44px;
+      max-width: 1000px;
+      margin: auto;
+      padding: 38px 46px;
+      background: var(--color-black);
+      border: 1px solid var(--color-gold);
+      border-radius: 24px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, .25);
+      color: var(--color-white);
+    }
+
+    .tm-num {
+      text-align: center;
+      padding-right: 44px;
+      border-right: 1px solid rgba(212, 175, 55, .4);
+    }
+
+    .tm-num b {
+      display: block;
+      font-family: 'Clash Display', sans-serif;
+      font-size: clamp(56px, 8vw, 84px);
+      line-height: 1;
+      color: var(--color-gold-light);
+    }
+
+    .tm-num span {
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--color-gold);
+    }
+
+    .tm-txt h3 {
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+
+    .tm-txt p {
+      color: var(--color-gray-light);
+      line-height: 1.7;
+    }
+
+    .tm-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .tm-pills span {
+      padding: 6px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--color-gold-light);
+      border: 1px solid rgba(212, 175, 55, .5);
+      border-radius: 30px;
+    }
+
+    @media (max-width: 992px) {
+      .spot {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        text-align: center;
+        margin-bottom: 70px;
+      }
+
+      .spot.flip .spot-photo {
+        order: 0;
+      }
+
+      .spot-info p,
+      .spot-info h2::after {
+        margin-inline: auto;
+      }
+
+      .ghost-name {
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      .tm-strip {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+        padding: 30px 24px;
+      }
+
+      .tm-num {
+        padding: 0 0 22px;
+        border-right: 0;
+        border-bottom: 1px solid rgba(212, 175, 55, .4);
+        width: 100%;
+      }
+
+      .tm-pills {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="navbar"></div>
+
+  <!-- INTRO -->
+  <section class="tm-hero">
+    <div class="breadcrumb"><a href="/">← 🏠</a><span class="separator">/</span><span>Team</span></div>
+    <span class="eyebrow">The Guest List</span>
+    <h1>Meet the humans behind <em>your growth</em></h1>
+    <p>At Black Tie Digital India, we blend creativity with strategy to deliver impactful results. Our team thrives on
+      collaboration, innovation and excellence, ensuring every project reflects precision, sophistication and measurable
+      growth.</p>
+  </section>
+
+  <!-- LEADERSHIP -->
+  <section class="n-section dark" style="padding-top:20px">
+    <div class="n-head">
+      <div class="bt-divider" aria-hidden="true"><i></i><svg viewBox="0 0 40 20" width="40">
+          <path d="M20 10 L2 1 V19 Z M20 10 L38 1 V19 Z" fill="#d4af37" />
+          <circle cx="20" cy="10" r="3.5" fill="#f5d76e" />
+        </svg><i></i></div><span class="eyebrow">In the Spotlight</span>
+      <h2>Our <em>leadership</em></h2>
+    </div>
+
+    <article class="spot" data-aos="fade-up">
+      <div class="spot-photo">
+        <span class="spot-no">01</span>
+        <img alt="Riya Mishra, Founder &amp; CEO" decoding="async" loading="lazy" src="/images/team/founder2.jpg" />
+      </div>
+      <div class="spot-info">
+        <span class="ghost-name" aria-hidden="true">Riya</span>
+        <span class="role">Founder &amp; CEO</span>
+        <h2>Riya Mishra</h2>
+        <p>Visionaries. Decision-makers. Culture-builders. Guiding our mission with experience and clarity.</p>
+      </div>
+    </article>
+
+    <article class="spot flip" data-aos="fade-up">
+      <div class="spot-photo">
+        <span class="spot-no">02</span>
+        <img alt="Rohit Mishra, Creative Director" decoding="async" loading="lazy"
+          src="/images/team/creative-director.jpg" />
+      </div>
+      <div class="spot-info">
+        <span class="ghost-name" aria-hidden="true">Rohit</span>
+        <span class="role">Creative Director</span>
+        <h2>Rohit Mishra</h2>
+        <p>SEO, ads, and everything in between. Data-driven, ROI-focused, and always optimizing.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- TEAM SIZE BAND -->
+  <section class="n-section slim">
+    <div class="tm-strip" data-aos="fade-up">
+      <div class="tm-num"><b class="count2" data-target="50" data-suffix="+">0</b><span>Specialists</span></div>
+      <div class="tm-txt">
+        <h3>One table. Every skill.</h3>
+        <p>Strategists, creatives, marketers and developers working together on every brand we take on.</p>
+        <div class="tm-pills">
+          <span>Strategists</span><span>Creatives</span><span>Marketers</span><span>Developers</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE WORK -->
+  <section class="n-section dark">
+    <div class="n-head">
+      <div class="bt-divider" aria-hidden="true"><i></i><svg viewBox="0 0 40 20" width="40">
+          <path d="M20 10 L2 1 V19 Z M20 10 L38 1 V19 Z" fill="#d4af37" />
+          <circle cx="20" cy="10" r="3.5" fill="#f5d76e" />
+        </svg><i></i></div><span class="eyebrow">Etiquette</span>
+      <h2>How our team <em>works</em></h2>
+    </div>
+    <div class="why-grid tm-values">
+      <div class="why" data-aos="fade-up" style="background:var(--color-charcoal);color:var(--color-white)"><i
+          class="fas fa-people-arrows"></i>
+        <h3>Collaboration</h3>
+        <p style="color:var(--color-gray-light)">Strategy, creative and media sit together from day one.</p>
+      </div>
+      <div class="why" data-aos="fade-up" data-aos-delay="100"
+        style="background:var(--color-charcoal);color:var(--color-white)"><i class="fas fa-lightbulb"></i>
+        <h3>Innovation</h3>
+        <p style="color:var(--color-gray-light)">We test new ideas and formats before they become trends.</p>
+      </div>
+      <div class="why" data-aos="fade-up" data-aos-delay="200"
+        style="background:var(--color-charcoal);color:var(--color-white)"><i class="fas fa-medal"></i>
+        <h3>Excellence</h3>
+        <p style="color:var(--color-gray-light)">High standards on every post, ad and page we ship.</p>
+      </div>
+      <div class="why" data-aos="fade-up" data-aos-delay="300"
+        style="background:var(--color-charcoal);color:var(--color-white)"><i class="fas fa-bullseye"></i>
+        <h3>Precision</h3>
+        <p style="color:var(--color-gray-light)">Decisions backed by data, measured against your goals.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALITIES -->
+  <section class="n-section slim">
+    <div class="n-head">
+      <div class="bt-divider" aria-hidden="true"><i></i><svg viewBox="0 0 40 20" width="40">
+          <path d="M20 10 L2 1 V19 Z M20 10 L38 1 V19 Z" fill="#d4af37" />
+          <circle cx="20" cy="10" r="3.5" fill="#f5d76e" />
+        </svg><i></i></div><span class="eyebrow">Skills at the Table</span>
+      <h2>What our team <em>covers</em></h2>
+    </div>
+    <div class="ind-grid">
+      <span><i class="fas fa-bullseye"></i>Performance Marketing</span>
+      <span><i class="fas fa-hashtag"></i>Social Media</span>
+      <span><i class="fas fa-gem"></i>Branding</span>
+      <span><i class="fas fa-magnifying-glass-chart"></i>SEO</span>
+      <span><i class="fas fa-laptop-code"></i>Web Development</span>
+      <span><i class="fas fa-clapperboard"></i>Creative &amp; Production</span>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="n-section dark">
+    <div class="tm-cta">
+      <div class="bt-divider" aria-hidden="true"><i></i><svg viewBox="0 0 40 20" width="40">
+          <path d="M20 10 L2 1 V19 Z M20 10 L38 1 V19 Z" fill="#d4af37" />
+          <circle cx="20" cy="10" r="3.5" fill="#f5d76e" />
+        </svg><i></i></div>
+      <h2>Come and <em>meet us</em></h2>
+      <p>Book a free strategy session and talk to the people who will actually work on your brand.</p>
+      <a class="consultation-btn" href="/contact/">RSVP Now</a>
+    </div>
+  </section>
+
+  <div id="footer"></div>
+  <div class="whatsapp-container">
+    <a class="whatsapp-float" href="https://wa.me/918890099108" target="_blank" rel="noopener"><img alt="WhatsApp"
+        decoding="async" loading="lazy" src="/images/icons8-whatsapp-96.png" /></a>
+    <span class="whatsapp-tooltip">Chat with a strategist</span>
+  </div>
+  <div class="cursor-hand"></div>
+  <script src="/js/script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+
+</html>
