@@ -1818,157 +1818,127 @@ label,
   }
 }
 
-/* ---------- 17. RSVP INVITATION (dark) ---------- */
-#rsvp>.bt-divider {
-  margin-bottom: 36px;
+/* ---------- 17. CONTACT CTA (dark, two columns) ---------- */
+#contact-cta>.bt-divider {
+  margin-bottom: 40px;
 }
 
-.invite {
-  max-width: 720px;
+.cta-split {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 64px;
+  align-items: center;
+  max-width: 1100px;
   margin: auto;
-  padding: 12px;
-  background: var(--gradient-gold);
-  border-radius: 22px;
 }
 
-.invite-border {
-  position: relative;
-  padding: 48px 36px;
-  text-align: center;
-  background: var(--section-dark);
-  border-radius: 14px;
-  border: 2px dashed rgba(212, 175, 55, .6);
-  font-family: 'Satoshi', sans-serif;
+.cta-text {
+  text-align: left;
 }
 
-.invite h2,
-.invite-small {
+.cta-text h2 {
   font-family: 'Cormorant Garamond', Georgia, serif;
-}
-
-.invite h2 {
-  font-size: clamp(32px, 5vw, 46px);
+  font-size: clamp(34px, 4.6vw, 54px);
   font-weight: 700;
-  margin-bottom: 10px;
+  line-height: 1.12;
+  margin-bottom: 16px;
 }
 
-.invite h2 em {
+.cta-text h2 em {
   font-style: normal;
   color: var(--color-gold-light);
 }
 
-.invite p {
+.cta-text p {
   color: var(--color-gray-light);
-  margin-bottom: 26px;
+  line-height: 1.75;
+  max-width: 520px;
 }
 
-.invite-small {
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font-size: 14px;
-  color: var(--color-gold-light) !important;
-  margin-bottom: 10px !important;
-}
-
-.seal {
-  width: 64px;
-  height: 64px;
-  margin: 0 auto 18px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--gradient-gold);
-  color: var(--color-true-black);
-  font-family: 'Cormorant Garamond', serif;
-  font-weight: 700;
-  font-size: 26px;
-  box-shadow: 0 0 0 4px var(--color-black), 0 0 0 6px var(--color-gold);
-}
-
-.corner {
-  position: absolute;
-  width: 26px;
-  height: 26px;
-  border: 2px solid var(--color-gold);
-}
-
-.corner.tl {
-  top: 10px;
-  left: 10px;
-  border-right: 0;
-  border-bottom: 0;
-}
-
-.corner.tr {
-  top: 10px;
-  right: 10px;
-  border-left: 0;
-  border-bottom: 0;
-}
-
-.corner.bl {
-  bottom: 10px;
-  left: 10px;
-  border-right: 0;
-  border-top: 0;
-}
-
-.corner.br {
-  bottom: 10px;
-  right: 10px;
-  border-left: 0;
-  border-top: 0;
-}
-
-.invite form {
-  display: grid;
+.cta-actions {
+  display: flex;
+  flex-direction: column;
   gap: 14px;
+  padding-left: 64px;
+  border-left: 1px solid rgba(212, 175, 55, .35);
 }
 
-.invite label {
-  display: grid;
-  gap: 6px;
-  text-align: left;
-  font-size: 12px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  color: var(--color-gold-light);
-}
-
-.invite input,
-.invite select {
-  padding: 14px;
-  border-radius: 10px;
-  border: 1px solid var(--color-border-dark);
-  background: var(--color-charcoal);
-  color: var(--color-white);
-  font: inherit;
-  letter-spacing: 0;
-  text-transform: none;
-  font-size: 15px;
-}
-
-.invite button {
-  border: 0;
-  font: inherit;
-  font-weight: 700;
+.cta-actions .consultation-btn {
   margin-top: 0;
+  text-align: center;
 }
 
-.rsvp-done {
-  margin-top: 18px;
-  color: var(--color-gold-light) !important;
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 22px;
+.cta-actions .consultation-btn i {
+  margin-left: 6px;
+  transition: transform 0.3s ease;
+}
+
+.cta-actions .consultation-btn:hover i {
+  transform: translateX(4px);
+}
+
+.cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border: 1px solid rgba(212, 175, 55, .6);
+  border-radius: 10px;
+  color: var(--color-gold-light);
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-true-black);
+  transform: translateY(-3px);
 }
 
 .invite-links {
-  margin: 22px 0 0 !important;
+  margin-top: 10px;
+  padding-top: 18px;
+  border-top: 1px solid var(--color-border-darker);
   font-size: 14px;
+  color: var(--color-gray);
 }
 
 .invite-links a {
   color: var(--color-gold);
+  text-decoration: none;
+}
+
+.invite-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 992px) {
+  .cta-split {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .cta-text {
+    text-align: center;
+  }
+
+  .cta-text p {
+    margin: 0 auto;
+  }
+
+  .cta-actions {
+    padding-left: 0;
+    padding-top: 40px;
+    border-left: 0;
+    border-top: 1px solid rgba(212, 175, 55, .35);
+    max-width: 460px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+  }
 }
 
 /* ---------- 18. FAQ (light) ---------- */
