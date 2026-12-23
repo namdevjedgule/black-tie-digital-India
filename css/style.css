@@ -1,18 +1,3 @@
-/* ==========================================================================
-   BLACK TIE DIGITAL INDIA - style.css
-   Organised in the same order as the home page:
-   00 Variables & base      08 Case studies          16 Testimonials
-   01 Section system        09 ROI calculator        17 RSVP invitation
-   02 Navbar & breadcrumb   10 Process timeline      18 FAQ
-   03 Hero                  11 Why us                19 Footer
-   04 Ticker                12 Dress your brand      20 Floating UI
-   05 Stats                 13 Industries            21 Other pages (shared)
-   06 Services              14 Partners              22 Smooth scroll & motion
-   07 Clients               15 (reserved)
-   Colour rhythm: LIGHT (cream) and DARK (black) sections alternate.
-   ========================================================================== */
-
-/* ---------- 00. VARIABLES & BASE ---------- */
 :root {
   --color-gold: #d4af37;
   --color-gold-light: #f5d76e;
@@ -126,7 +111,6 @@ label,
   margin-top: 40px;
 }
 
-/* ---------- 01. SECTION SYSTEM (rhythm, headings, bow-tie divider) ---------- */
 .n-section {
   padding: 90px 6%;
   background: var(--section-light);
@@ -220,6 +204,112 @@ label,
   flex: 1;
   height: 1px;
   background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+/* Paste at the very END of css/style.css */
+
+/* same section spacing */
+.n-section,
+.n-section.slim,
+.clients-section,
+.partner-section,
+.testimonial {
+  padding: 80px 5%;
+}
+
+/* no side padding here, so the horizontal scroll keeps working */
+.case-study-scroll {
+  padding-top: 80px;
+}
+
+.case-study-scroll .n-head {
+  padding: 0 5%;
+}
+
+/* same heading block everywhere */
+section .n-head {
+  width: 100%;
+  max-width: none;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+section .n-head .eyebrow {
+  margin: 0 0 16px;
+  line-height: 1.5;
+}
+
+section .n-head h2 {
+  width: 100%;
+  margin: 0;
+  font-family: 'Clash Display', sans-serif;
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.3px;
+}
+
+section .n-head p {
+  max-width: 720px;
+  margin: 16px auto 0;
+  padding: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  white-space: normal;
+  color: #666;
+}
+
+section.dark .n-head p {
+  color: var(--color-gray);
+}
+
+#contact-cta>.n-head>.bt-divider,
+section .n-head>.bt-divider {
+  margin: 0 auto 24px;
+}
+
+.testimonial .testimonial-slider {
+  margin-top: 0;
+}
+
+/* contact buttons in a centred row below the heading */
+#contact-cta .cta-actions {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  border: 0;
+}
+
+#contact-cta .invite-links {
+  width: 100%;
+  text-align: center;
+}
+
+@media (max-width: 576px) {
+
+  .n-section,
+  .n-section.slim,
+  .clients-section,
+  .partner-section,
+  .testimonial {
+    padding: 60px 5%;
+  }
+
+  .case-study-scroll {
+    padding-top: 60px;
+  }
+
+  section .n-head {
+    margin-bottom: 32px;
+  }
+
+  #contact-cta .cta-actions {
+    flex-direction: column;
+  }
 }
 
 /* ---------- 02. NAVBAR & BREADCRUMB ---------- */
@@ -1578,8 +1668,8 @@ label,
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 16px;
-  max-width: 1000px;
+  gap: 10px;
+  width: 100;
   margin: auto;
 }
 

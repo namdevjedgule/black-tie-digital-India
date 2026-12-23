@@ -1,18 +1,5 @@
-/* ==========================================================================
-   BLACK TIE DIGITAL INDIA - script.js
-   Order follows the home page:
-   00 Smooth scroll (Lenis)   05 Stats counters        10 ROI calculator
-   01 Navbar & footer         06 Clients & partners    11 Process timeline
-   02 Cursor (unchanged)      07 Case studies          12 Dress your brand
-   03 Back to top             08 Testimonials          13 RSVP form
-   04 Hero                    09 Ticker                14 Sticky CTA
-   All blocks are guarded, so this file is safe on every page.
-   Needs (before this file): https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js
-   ========================================================================== */
-
 document.addEventListener("DOMContentLoaded", function () {
 
-  /* ---------- 00. Smooth scrolling (Lenis) ---------- */
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let lenis = null;
 
@@ -22,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
       easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true
     });
-    window.__lenis = lenis; // used by the case viewer below
+    window.__lenis = lenis; 
     (function raf(time) {
       lenis.raf(time);
       requestAnimationFrame(raf);
@@ -34,7 +21,6 @@ document.addEventListener("DOMContentLoaded", function () {
     else window.scrollTo({ top: y, behavior: "smooth" });
   }
 
-  /* ---------- 01. Navbar & footer ---------- */
   function loadHTML(id, file, callback) {
     fetch(file)
       .then(response => {
